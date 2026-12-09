@@ -1,0 +1,22 @@
+[
+  {
+    "email": "sundar@gmsil.com",
+    "password": "test@123",
+    "validity": "Valid"
+  },
+  {
+    "email": "abc@gmail.com",
+    "password": "abc@123",
+    "validity": "Invalid"
+  },
+  {
+    "email": "xyz@gmail.com",
+    "password": "xyz@123",
+    "validity": "Invalid"
+  },
+  {
+    "email": "",
+    "password": "",
+    "validity": "Invalid"
+  }
+]
